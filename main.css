@@ -7,8 +7,8 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
-
 :root {
+    /* Bruk disse fargene */
     --BakgrunnFarge: rgb(16, 13, 33)k;
     --textFarge: blue;
 }
