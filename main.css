@@ -12,3 +12,8 @@
     --BakgrunnFarge: rgb(16, 13, 33)k;
     --textFarge: blue;
 }
+
+body {
+    background-color: var(--BakgrunnFarge);
+    color: var(--textFarge)
+}
